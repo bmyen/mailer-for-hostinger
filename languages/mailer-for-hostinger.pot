@@ -1,0 +1,188 @@
+# Translation template of Mailer for Hostinger Mail API.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mailer for Hostinger Mail API 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: mailer-for-hostinger\n"
+
+msgid "You are receiving this email because you used %s."
+msgstr ""
+
+msgid "Access denied."
+msgstr ""
+
+msgid "Hello Alex,"
+msgstr ""
+
+msgid "This is what your emails will look like. Any HTML email sent by WordPress or a plugin is wrapped in this layout."
+msgstr ""
+
+msgid "A button"
+msgstr ""
+
+msgid "See you soon!"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "is not configured yet: emails are still sent by the server (often marked as spam)."
+msgstr ""
+
+msgid "Add your API token"
+msgstr ""
+
+msgid "All emails sent by this site go through the Hostinger Mail API. The sender is the mailbox linked to the token (the API does not allow another From address or a Reply-To header)."
+msgstr ""
+
+msgid "Enable"
+msgstr ""
+
+msgid "Send emails through Hostinger"
+msgstr ""
+
+msgid "API token"
+msgstr ""
+
+msgid "Defined in wp-config.php (HOSTINGER_MAIL_TOKEN)."
+msgstr ""
+
+msgid "In hPanel: Emails → your domain → Agentic Mail → API access → create a token. A token from hPanel → API (VPS/DNS) will not work here."
+msgstr ""
+
+msgid "Mailbox ID"
+msgstr ""
+
+msgid "Starts with “AC”. Save the token, then click “Detect mailboxes” below."
+msgstr ""
+
+msgid "Detected mailboxes:"
+msgstr ""
+
+msgid "Sender name"
+msgstr ""
+
+msgid "Fallback"
+msgstr ""
+
+msgid "If the API fails, try the regular server mail"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Email template"
+msgstr ""
+
+msgid "HTML emails are wrapped automatically in a clean card layout. Pick a color, a logo and a footer: the preview updates as you type."
+msgstr ""
+
+msgid "Use this template"
+msgstr ""
+
+msgid "Color"
+msgstr ""
+
+msgid "Header title"
+msgstr ""
+
+msgid "(shown when there is no logo)"
+msgstr ""
+
+msgid "Logo"
+msgstr ""
+
+msgid "(optional)"
+msgstr ""
+
+msgid "Choose an image"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Footer text"
+msgstr ""
+
+msgid "Rounded corners"
+msgstr ""
+
+msgid "Save template"
+msgstr ""
+
+msgid "Preview"
+msgstr ""
+
+msgid "Detect mailboxes"
+msgstr ""
+
+msgid "Send a test email"
+msgstr ""
+
+msgid "Send test"
+msgstr ""
+
+msgid "Log (last %d emails)"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Recipient"
+msgstr ""
+
+msgid "Subject"
+msgstr ""
+
+msgid "Result"
+msgstr ""
+
+msgid "No email sent yet."
+msgstr ""
+
+msgid "Failed: %s"
+msgstr ""
+
+msgid "Mailbox ID saved automatically."
+msgstr ""
+
+msgid "Invalid email address."
+msgstr ""
+
+msgid "Hostinger Mail test – %s"
+msgstr ""
+
+msgid "This is a test email sent from %s."
+msgstr ""
+
+msgid "Test email sent (%s)."
+msgstr ""
+
+msgid "Sending failed: %s"
+msgstr ""
+
+msgid "Missing API token."
+msgstr ""
+
+msgid "Sending limit reached (429). Try again later."
+msgstr ""
+
+msgid "Token rejected (%d): check the token and its access to the mailbox."
+msgstr ""
+
+msgid "sent (API)"
+msgstr ""
+
+msgid "FAILED: %s"
+msgstr ""
+
+msgid "Sends every WordPress email (wp_mail) through the Hostinger Mail API instead of the server's mail() function. Includes a branded HTML template, a test tool and a send log."
+msgstr ""
+
+msgid "%d mailbox detected."
+msgid_plural "%d mailboxes detected."
+msgstr[0] ""
+msgstr[1] ""

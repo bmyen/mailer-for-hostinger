@@ -1,0 +1,189 @@
+# French translation of Mailer for Hostinger Mail API.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mailer for Hostinger Mail API 1.0.0\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: mailer-for-hostinger\n"
+
+msgid "You are receiving this email because you used %s."
+msgstr "Vous recevez cet e-mail car vous avez utilisé le site %s."
+
+msgid "Access denied."
+msgstr "Accès refusé."
+
+msgid "Hello Alex,"
+msgstr "Bonjour Alex,"
+
+msgid "This is what your emails will look like. Any HTML email sent by WordPress or a plugin is wrapped in this layout."
+msgstr "Voici à quoi ressembleront vos e-mails. Tout e-mail HTML envoyé par WordPress ou une extension est habillé avec ce modèle."
+
+msgid "A button"
+msgstr "Un bouton"
+
+msgid "See you soon!"
+msgstr "À bientôt !"
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "is not configured yet: emails are still sent by the server (often marked as spam)."
+msgstr "n'est pas encore configuré : les e-mails partent encore par le serveur (souvent classés en spam)."
+
+msgid "Add your API token"
+msgstr "Ajouter le jeton API"
+
+msgid "All emails sent by this site go through the Hostinger Mail API. The sender is the mailbox linked to the token (the API does not allow another From address or a Reply-To header)."
+msgstr "Tous les e-mails du site passent par l'API Mail d'Hostinger. L'expéditeur est la boîte e-mail liée au jeton (l'API ne permet ni une autre adresse d'expéditeur, ni « Répondre à »)."
+
+msgid "Enable"
+msgstr "Activer"
+
+msgid "Send emails through Hostinger"
+msgstr "Envoyer les e-mails via Hostinger"
+
+msgid "API token"
+msgstr "Jeton API"
+
+msgid "Defined in wp-config.php (HOSTINGER_MAIL_TOKEN)."
+msgstr "Défini dans wp-config.php (HOSTINGER_MAIL_TOKEN)."
+
+msgid "In hPanel: Emails → your domain → Agentic Mail → API access → create a token. A token from hPanel → API (VPS/DNS) will not work here."
+msgstr "Dans hPanel : E-mails → votre domaine → Agentic Mail → API access → créer un jeton. Un jeton de hPanel → API (VPS/DNS) ne fonctionne pas ici."
+
+msgid "Mailbox ID"
+msgstr "Identifiant de la boîte"
+
+msgid "Starts with “AC”. Save the token, then click “Detect mailboxes” below."
+msgstr "Commence par « AC ». Enregistrez le jeton, puis cliquez sur « Détecter les boîtes » plus bas."
+
+msgid "Detected mailboxes:"
+msgstr "Boîtes détectées :"
+
+msgid "Sender name"
+msgstr "Nom d'expéditeur"
+
+msgid "Fallback"
+msgstr "Secours"
+
+msgid "If the API fails, try the regular server mail"
+msgstr "Si l'API échoue, tenter l'envoi classique du serveur"
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Email template"
+msgstr "Modèle d'e-mail"
+
+msgid "HTML emails are wrapped automatically in a clean card layout. Pick a color, a logo and a footer: the preview updates as you type."
+msgstr "Les e-mails HTML sont habillés automatiquement. Choisissez une couleur, un logo et un pied de page : l'aperçu se met à jour pendant la saisie."
+
+msgid "Use this template"
+msgstr "Utiliser ce modèle"
+
+msgid "Color"
+msgstr "Couleur"
+
+msgid "Header title"
+msgstr "Titre du bandeau"
+
+msgid "(shown when there is no logo)"
+msgstr "(affiché s'il n'y a pas de logo)"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "(optional)"
+msgstr "(facultatif)"
+
+msgid "Choose an image"
+msgstr "Choisir une image"
+
+msgid "Remove"
+msgstr "Retirer"
+
+msgid "Footer text"
+msgstr "Texte du pied de page"
+
+msgid "Rounded corners"
+msgstr "Coins arrondis"
+
+msgid "Save template"
+msgstr "Enregistrer le modèle"
+
+msgid "Preview"
+msgstr "Aperçu"
+
+msgid "Detect mailboxes"
+msgstr "Détecter les boîtes"
+
+msgid "Send a test email"
+msgstr "Envoyer un e-mail de test"
+
+msgid "Send test"
+msgstr "Envoyer le test"
+
+msgid "Log (last %d emails)"
+msgstr "Journal (%d derniers envois)"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Recipient"
+msgstr "Destinataire"
+
+msgid "Subject"
+msgstr "Sujet"
+
+msgid "Result"
+msgstr "Résultat"
+
+msgid "No email sent yet."
+msgstr "Aucun envoi pour le moment."
+
+msgid "Failed: %s"
+msgstr "Échec : %s"
+
+msgid "Mailbox ID saved automatically."
+msgstr "Identifiant enregistré automatiquement."
+
+msgid "Invalid email address."
+msgstr "Adresse e-mail invalide."
+
+msgid "Hostinger Mail test – %s"
+msgstr "Test Hostinger Mail – %s"
+
+msgid "This is a test email sent from %s."
+msgstr "Ceci est un e-mail de test envoyé depuis %s."
+
+msgid "Test email sent (%s)."
+msgstr "E-mail de test envoyé (%s)."
+
+msgid "Sending failed: %s"
+msgstr "Échec de l'envoi : %s"
+
+msgid "Missing API token."
+msgstr "Jeton API manquant."
+
+msgid "Sending limit reached (429). Try again later."
+msgstr "Limite d'envoi atteinte (429), réessayez plus tard."
+
+msgid "Token rejected (%d): check the token and its access to the mailbox."
+msgstr "Jeton refusé (%d) : vérifiez le jeton et ses droits sur la boîte."
+
+msgid "sent (API)"
+msgstr "envoyé (API)"
+
+msgid "FAILED: %s"
+msgstr "ÉCHEC : %s"
+
+msgid "Sends every WordPress email (wp_mail) through the Hostinger Mail API instead of the server's mail() function. Includes a branded HTML template, a test tool and a send log."
+msgstr "Envoie tous les e-mails de WordPress (wp_mail) via l'API Mail d'Hostinger au lieu de la fonction mail() du serveur. Avec un modèle HTML à vos couleurs, un outil de test et un journal des envois."
+
+msgid "%d mailbox detected."
+msgid_plural "%d mailboxes detected."
+msgstr[0] "%d boîte détectée."
+msgstr[1] "%d boîtes détectées."
