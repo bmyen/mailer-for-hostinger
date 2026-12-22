@@ -639,6 +639,11 @@ final class Mailer_For_Hostinger {
 			$payload['text'] = $message;
 		}
 
+		// pre_wp_mail runs before WordPress splits newline-separated attachment paths.
+		if ( is_string( $attachments ) ) {
+			$attachments = explode( "\n", str_replace( "\r\n", "\n", $attachments ) );
+		}
+
 		$files = array();
 		foreach ( (array) $attachments as $f ) {
 			if ( is_string( $f ) && is_readable( $f ) && filesize( $f ) < self::MAX_FILE ) {
